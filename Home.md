@@ -1,1 +1,1 @@
-Welcome to the verkefni2-vesm2 wiki!
+(verkefni 2)[https://github.com/SiggiMatti/verkefni2-vesm2/wiki/Sk%C3%BDrsla]
