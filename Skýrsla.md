@@ -5,3 +5,4 @@ Einn erfiðleiki í þessu verkefni var að láta takka virka í pinna 0 en þa�
 ![mynd2](https://github.com/SiggiMatti/verkefni2-vesm2/blob/master/Camera%20Roll/lodun2.jpg)
 ![mynd3](https://github.com/SiggiMatti/verkefni2-vesm2/blob/master/Camera%20Roll/lodun3.jpg)
 ![mynd4](https://github.com/SiggiMatti/verkefni2-vesm2/blob/master/Camera%20Roll/lodun4.jpg)
+![mynd5](https://github.com/SiggiMatti/verkefni2-vesm2/blob/master/Camera%20Roll/lodun5.jpg)
