@@ -2,7 +2,8 @@
 
 Einn erfiðleiki í þessu verkefni var að láta takka virka í pinna 0 en það virkaði ekki hjá mér því að takkinn truflaði alltaf arduinoinn svo ég ákvað bara að hafa engan takka því það var bara ekki að virka og ákvað þá að hafa takkann á stýripinnanum til þess að hreinsa skjáinn og þurfti þá bara að láta stýripinnann teikna án þess að ýta á takka. Annar erfiðleiki var að mæla allt með litla veroboardinu og vírunum sem að stingast allstaðar svo ég vona að mælingarnar mínar séu réttar þegar að ég prenta út 3D hönnunina. Ég ákvað að hafa 3D hönnunina mína hafa eitt aðalbox og síðan lok sem er er eins og L í laginu og lokar boxinu. Ég ákvað að gera þetta því að þetta er frekar einfalt og svo mesti tíminn minn gat farið í að mæla allt rétt (vonandi). Þessi hönnun passar líka að þótt að rásin passar ekki alveg þá get ég látið mesta hlutann af lokinu á kassan bara með því að renna því á eins langt og það kemst.  
 [Vídjó af virkni](https://github.com/SiggiMatti/verkefni2-vesm2/blob/master/Camera%20Roll/IMG_0243.MOV)  
-[Þrívíddarhönnun](https://github.com/SiggiMatti/verkefni2-vesm2/blob/master/Verkefni2-Vesm2.stl)
+[Þrívíddarhönnun](https://github.com/SiggiMatti/verkefni2-vesm2/blob/master/Verkefni2-Vesm2.stl)  
+[Kóðaskrá](https://github.com/SiggiMatti/verkefni2-vesm2/blob/master/matrix-verkefni2.ino)  
 ![mynd1](https://github.com/SiggiMatti/verkefni2-vesm2/blob/master/Camera%20Roll/lodun1.jpg)
 ![mynd2](https://github.com/SiggiMatti/verkefni2-vesm2/blob/master/Camera%20Roll/lodun2.jpg)
 ![mynd3](https://github.com/SiggiMatti/verkefni2-vesm2/blob/master/Camera%20Roll/lodun3.jpg)
